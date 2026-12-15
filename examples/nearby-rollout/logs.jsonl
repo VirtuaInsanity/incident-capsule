@@ -1,0 +1,2 @@
+{"code":"POOL_TIMEOUT","service":"svc-1","ts":"2026-01-01T12:10:00Z"}
+{"code":"HTTP_5XX","service":"svc-1","ts":"2026-01-01T12:12:00Z"}
